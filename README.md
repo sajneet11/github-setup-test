@@ -1,2 +1,4 @@
-# github-setup-test
-First repository to learn GitHub basics
+# GitHub Setup Test
+
+This repository is created to get familiar with GitHub.
+More projects coming soon.
